@@ -1,9 +1,3 @@
-# 🎮 Sistema de Gestión — Tienda de Videojuegos
-
-Ejercicio integrador en Python que simula el sistema de administración de inventario y ventas de una tienda de videojuegos, desarrollado completamente en consola.
-
----
-
 ## 📋 Descripción del Ejercicio
 
 El programa permite gestionar un catálogo de videojuegos almacenado en un diccionario de Python. A través de un menú interactivo, el usuario puede agregar productos, consultar el inventario, registrar ventas con factura, ver estadísticas y más. El objetivo es practicar los fundamentos esenciales del lenguaje Python en un contexto realista.
