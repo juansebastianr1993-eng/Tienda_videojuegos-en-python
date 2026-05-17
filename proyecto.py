@@ -1,6 +1,7 @@
 # ============================================================
 #   SISTEMA DE GESTIÓN - TIENDA DE VIDEOJUEGOS
-#   Ejercicio Integrador en Python
+#   
+#   Proyecto elaborado por: John Alexander Prieto y Juan Sebastián Restrepo
 # ============================================================
 
 
