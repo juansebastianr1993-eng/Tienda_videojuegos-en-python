@@ -1,3 +1,7 @@
+## Proyecto elaborado por
+- John Alexander Prieto.  
+- Juan Sebastián Restrepo.
+
 ## 📋 Descripción del Ejercicio
 
 El programa permite gestionar un catálogo de videojuegos almacenado en un diccionario de Python. A través de un menú interactivo, el usuario puede agregar productos, consultar el inventario, registrar ventas con factura, ver estadísticas y más. El objetivo es practicar los fundamentos esenciales del lenguaje Python en un contexto realista.
